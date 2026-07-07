@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style/bootstrap.min.css">
+    <link rel="stylesheet" href="style/all.min.css">
+    <link rel="stylesheet" href="style/css.css">
+    <title>weather</title>
+</head>
+
+<body>
+    <header class="input-container pt-4">
+        <div class="container d-flex justify-content-center position-relative" style="max-width: 500px;">
+            <input type="text" class="city-input form-control rounded-pill border-0 ps-4"
+                placeholder="search city">
+
+            <button class="search-btn btn position-absolute end-0 me-4 border-0 text-white">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+    </header>
+
+    <div class="container align-content-center">
+        <section id="weather-info">
+            <div class="location-date-container">
+                <div class="location">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h4 class="country-txt">egypt</h4>
+                </div>
+                <h5 class="current-date-txt">wed, 07, Aug</h5>
+            </div>
+
+            <div class="weather-summary-container d-flex justify-content-between">
+                <img src="assets/weather/clouds.svg" class="weather-summary-img">
+                <div class="weather-summary-info">
+                    <h1 class="temp-txt">29°C</h1>
+                    <h3 class="condition-txt">clouds</h3>
+                </div>
+            </div>
+
+            <div class="weather-condition-container">
+                <div class="condition-item">
+                    <i class="fa-solid fa-droplet"></i>
+                    <div class="condition-info">
+                        <h5>humidity</h5>
+                        <h5 class="humidity-value-txt">55%</h5>
+                    </div>
+                </div>
+                <div class="condition-item">
+                    <i class="fa-solid fa-wind"></i>
+                    <div class="condition-info">
+                        <h5>wind speed</h5>
+                        <h5 class="wind-value-txt">2 M/s</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div id="forecast-items-container"></div>
+        </section>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/javascript.js"></script>
+</body>
+
+</html>
